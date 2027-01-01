@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #493d45;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #b65d85;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #8a7a83;
+}
+
+.profile {
+    background: #f9dce8;
+    padding: 12px 18px;
+    border-radius: 25px;
+}
+
+.welcome {
+    background: linear-gradient(135deg, #f7c9dc, #e7d9f7);
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #c16b91;
+    margin-bottom: 8px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #a9587d;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #e8c9d7;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #c16b91;
+}
+
+button {
+    background: #c16b91;
+    color: white;
+    border: none;
+    padding: 13px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #a9587d;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff5f8;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+#taskList li button {
+    padding: 7px 10px;
+    background: #e7a1b7;
+}
+
+#progressText {
+    margin: 15px 0 8px;
+    font-size: 14px;
+}
+
+.progress-background {
+    height: 12px;
+    background: #f4e5ec;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: #c16b91;
+    transition: width 0.3s;
+}
+
+#hoursMessage {
+    color: #a9587d;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #9b8490;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+}
+

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>My Study Space ✨</h1>
+                <p id="today"></p>
+            </div>
+            <div class="profile">🎓 Student</div>
+        </header>
+
+        <section class="welcome">
+            <h2>Welcome back! 💗</h2>
+            <p>Small steps every day lead to big achievements.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="studyHours">0</h3>
+                <p>Study Hours</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Today's Tasks 📝</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                    placeholder="Enter a new task...">
+                <button id="addTaskBtn">Add Task +</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="progressText">0% completed</p>
+
+            <div class="progress-background">
+                <div id="progressBar"></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Study Tracker 📚</h2>
+            <p>How many hours did you study today?</p>
+
+            <div class="task-input">
+                <input type="number" id="hoursInput"
+                    min="0" max="24" step="0.5"
+                    placeholder="Enter study hours">
+                <button id="saveHoursBtn">Save Hours</button>
+            </div>
+
+            <p id="hoursMessage"></p>
+        </section>
+
+        <footer>
+            <p>Made with 💗 using HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
